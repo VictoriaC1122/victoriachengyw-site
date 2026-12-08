@@ -5,4 +5,4 @@ Disallow: /posts/
 Disallow: /resume/
 Disallow: /*.pdf$
 
-Sitemap: https://victoriac1122.github.io/sitemap.xml
+Sitemap: https://victoriachengyw.com/sitemap.xml
