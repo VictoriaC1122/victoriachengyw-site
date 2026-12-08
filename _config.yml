@@ -1,0 +1,11 @@
+# Keep historical source files in Git without publishing them on the current site.
+exclude:
+  - aold
+  - resume/aaomletterofacceptance.pdf
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor/bundle
+  - vendor/cache
+  - vendor/gems
+  - vendor/ruby
